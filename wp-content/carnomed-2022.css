@@ -90,8 +90,8 @@ body.p-stimuno {
 body.p-sulforafan {
   --cm-mesh-color: var(--accent);
   --cm-mesh-alpha: 0.16;
-  --accent: #41854c; --accent-soft: #73a57b; --accent-ink: #41854c;
-  --foil-hi: #7fb389; --foil-mid: #41854c; --foil-lo: #2a5a32;
+  --accent: #8a6a1c; --accent-soft: #d8bb74; --accent-ink: #8a6a1c;
+  --foil-hi: #d8bb74; --foil-mid: #8a6a1c; --foil-lo: #8a6a1c;
 }
 
 /* CreGAAtine stoi poza systemem etykiet z 2022 — nie ma białej etykiety
@@ -332,13 +332,13 @@ h1 sup, h2 sup {
    pisana jest nazwa produktu i pojedyncze wyróżnienia, nie zdania.
    Akcent w treści ciągłej dawał dodatkowo złoty tekst na bieli,
    czyli kontrast poniżej progu czytelności. */
-[style*="color: #729d3e"], [style*="color:#729d3e"],
-[style*="color: #83a04d"], [style*="color:#83a04d"],
-[style*="color: #c2d453"], [style*="color:#c2d453"],
-[style*="color: #c2d455"], [style*="color:#c2d455"],
-[style*="color: #d5da3a"], [style*="color:#d5da3a"],
+[style*="color: #8a6a1c"], [style*="color:#8a6a1c"],
+[style*="color: #8a6a1c"], [style*="color:#8a6a1c"],
+[style*="color: #c29a3a"], [style*="color:#c29a3a"],
+[style*="color: #c29a3a"], [style*="color:#c29a3a"],
+[style*="color: #c29a3a"], [style*="color:#c29a3a"],
 [style*="color: #d5ae1d"], [style*="color:#d5ae1d"],
-[style*="color: #aaae2e"], [style*="color:#aaae2e"],
+[style*="color: #c29a3a"], [style*="color:#c29a3a"],
 [style*="color: #82c0c7"], [style*="color:#82c0c7"] {
   color: var(--cm-ink-soft) !important;
 }
@@ -1510,7 +1510,7 @@ html body #page-container #main-header.et-fixed-header {
    zestaw kolorów ze starej palety:
 
      .et_fixed_nav #page-container .et-fixed-header#top-header
-         { background-color:#83a04d!important }
+         { background-color:#8a6a1c!important }
 
    To specyficzność (2,2,0) — dwa identyfikatory i dwie klasy. Reguły
    z sekcji wyżej mają (2,1,2) i przegrywają, bo kaskada porównuje klasy
@@ -1568,7 +1568,7 @@ html body #page-container .et_pb_section.et_pb_with_background {
 
 /* Przyciski */
 /* Przyciski formularzy Divi to <button>, nie <a> — bez osobnego selektora
-   typu zostawały w starej palecie (zmierzone: zieleń #83a04d na „wyślij”,
+   typu zostawały w starej palecie (zmierzone: zieleń #8a6a1c na „wyślij”,
    pomarańcz #f58644 na „Prześlij”), mimo poprawnego już obrysu. */
 html body #page-container .et_pb_section a.et_pb_button,
 html body #page-container .et_pb_section a.et_pb_button:hover,
@@ -1618,7 +1618,7 @@ html body #page-container button[type="submit"]:hover {
 
      body #page-container .et_pb_section
        .et_pb_contact_form_0.et_pb_contact_form_container.et_pb_module
-       .et_pb_button                       { color:#83a04d !important }
+       .et_pb_button                       { color:#8a6a1c !important }
 
    To pięć klas — specyficzność (1,5,1). Wcześniejsze reguły miały (1,2,3)
    i przegrywały mimo !important, więc przycisk „wyślij” zostawał zielony.
@@ -1668,7 +1668,7 @@ html body #page-container .et-fixed-header #top-menu li.ds-custom-link-menu > a 
   padding: 0.7em 1.4em !important;
   border-radius: 0 !important;
   box-shadow: none !important;
-  /* Wtyczka rysuje wokół tego linku limonkowy obrys #d5da3a ze starej
+  /* Wtyczka rysuje wokół tego linku limonkowy obrys #c29a3a ze starej
      palety — bez tego zostawał jasny kant wokół wypełnionego przycisku. */
   border: 1px solid var(--accent-ink) !important;
 }
@@ -2236,8 +2236,8 @@ html body #page-container img[src*="logo-carnomed-kwadrat"] {
 /* --- Ostatnie zielenie z czasów limonkowej strony -------------------------
    Akcent stron nieprodukowych to od 2026 złoto (sekcja 1). Te miejsca miały
    kolor wpisany na sztywno i nie słuchały tokenów:
-   - ramka „Treść ma charakter informacyjny” pod wpisami: inline #c2d453,
-   - liczniki Divi („3361 wykonanych badań HRV”): #729d3e!important
+   - ramka „Treść ma charakter informacyjny” pod wpisami: inline #c29a3a,
+   - liczniki Divi („3361 wykonanych badań HRV”): #8a6a1c!important
      w arkuszu sekcji, z klasą licznika (0-3-1), więc tu 1-4-2. */
 html body aside.medical-disclaimer {
   border-left-color: var(--accent) !important;

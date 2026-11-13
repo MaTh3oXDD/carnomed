@@ -28,6 +28,9 @@ RewriteRule ^(.*)$ https://carno-med.pl/$1 [R=301,L]
 # 2a. Scalenie duplikatu tresci (4513 slow identycznych)
 RewriteRule ^badania-naukowe/?$ https://carno-med.pl/skladniki/ [R=301,L]
 
+# 2a'. Wycofane produkty -> przeglad produktow
+RewriteRule ^(komplex-q10|kolostrum-extra)/?$ https://carno-med.pl/produkty/ [R=301,L]
+
 # 2b. Kanibalizacja: dwa artykuly o karnozynie jako "eliksirze mlodosci"
 #     scalone w /karnozyna-substancja-xxi-wieku/
 RewriteRule ^karnozyna-substancja-xxi-wieku-zwana-eliksirem-mlodosci/?$ https://carno-med.pl/karnozyna-substancja-xxi-wieku/ [R=301,L]

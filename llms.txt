@@ -10,11 +10,9 @@ Dane firmy: Carnomed sp. z o.o., ul. Dolnych Mlynow 3/1, 31-124 Krakow,
 NIP 6762533264, KRS 0000686603, tel. +48 883 190 483, biuro@carno-med.pl.
 
 ## Produkty
-- [Przeglad produktow](https://carno-med.pl/produkty/): cztery suplementy Carnomed w jednym miejscu
+- [Przeglad produktow](https://carno-med.pl/produkty/): dwa suplementy Carnomed w jednym miejscu
 - [Karnozin extra](https://carno-med.pl/karnozin-extra/): L-karnozyna, 375 mg w porcji dziennej, 120 kapsulek
 - [creGAAtine](https://carno-med.pl/cregaatine/): monohydrat kreatyny z kwasem guanidynooctowym (GAA), 60 saszetek
-- [Komplex Q10](https://carno-med.pl/komplex-q10/): koenzym Q10, 70 mg w kapsulce, 120 kapsulek
-- [Kolostrum extra Pure Gold](https://carno-med.pl/kolostrum-extra/): kolostrum 500 mg w kapsulce, 120 kapsulek
 
 ## Wiedza o karnozynie
 - [Czym jest karnozyna](https://carno-med.pl/karnozyna-substancja-xxi-wieku/): definicja, wystepowanie, dzialanie
