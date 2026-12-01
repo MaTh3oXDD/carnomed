@@ -72,8 +72,8 @@ Header always set Permissions-Policy "geolocation=(), microphone=(), camera=(), 
 Header always set Cross-Origin-Opener-Policy "same-origin"
 
 # Content-Security-Policy — wersja zgodna z obecnymi zaleznosciami.
-# Po usunieciu pushpushgo i Font Awesome mozna zaostrzyc do 'self'.
-Header always set Content-Security-Policy "default-src 'self'; script-src 'self' 'unsafe-inline' https://s-eu-1.pushpushgo.com; style-src 'self' 'unsafe-inline' https://use.fontawesome.com https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com https://use.fontawesome.com data:; img-src 'self' data: https:; frame-src https://www.youtube.com https://www.youtube-nocookie.com; connect-src 'self' https://s-eu-1.pushpushgo.com; base-uri 'self'; form-action 'self'"
+# Po usunieciu Font Awesome mozna zaostrzyc do 'self'.
+Header always set Content-Security-Policy "default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://use.fontawesome.com https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com https://use.fontawesome.com data:; img-src 'self' data: https:; frame-src https://www.youtube.com https://www.youtube-nocookie.com; connect-src 'self'; base-uri 'self'; form-action 'self'"
 
 # Usun naglowek ujawniajacy stack
 Header unset X-Powered-By
